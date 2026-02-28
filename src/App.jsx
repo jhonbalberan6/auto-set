@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import TopNavbar from "./components/TopNavbar";
 import BottomNav from "./components/BottomNav";
 import Dashboard from "./components/Dashboard";
@@ -395,6 +396,7 @@ export default function App() {
       </main>
 
       <BottomNav activeView={bottomNavView} onNavigate={switchView} />
+      <Analytics />
     </div>
   );
 }
